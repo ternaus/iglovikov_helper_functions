@@ -4,23 +4,23 @@ In that work, authors apply 15 different augmentations to the original dataset w
 
 Augmentations:
 
-In the paper  | In [Albumentations](https://github.com/albumentations-team/albumentations)  |
+In the paper  | In [Albumentations](https://albumentations.ai)  |
 :-----:|:---------:|
-gaussian_noise | [GaussNoise()](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.GaussNoise)  |
+gaussian_noise | [GaussNoise()](https://albumentations.ai/explore/transform/GaussNoise/)  |
 shot_noise | - |
 impulse_noise | - |
 defocus_blur | - |
 glass_blur | - |
-motion_blur | [MotionBlur()](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.MotionBlur) |
+motion_blur | [MotionBlur()](https://albumentations.ai/explore/transform/MotionBlur/) |
 zoom_blur   | -  |
-snow   | [RandomSnow](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.RandomSnow) |
+snow   | [RandomSnow](https://albumentations.ai/explore/transform/RandomSnow/) |
 frost | -  |
-fog | [RandomFog()](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.RandomFog)  |
-brightness    | [RandomBrightnessContrast(contrast_limit=0)](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.RandomBrightnessContrast)  |
-contrast | [RandomBrightnessContrast(brightness_limit=0)](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.RandomBrightnessContrast) |
-elastic_transform | [ElasticTransform()](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.ElasticTransform) |
-pixelate | [Downscale(interpolation=cv2.INTER_NEAREST)](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.Downscale) |
-jpeg_compression | [ImageCompression(compression_type=0)](https://albumentations.readthedocs.io/en/latest/api/augmentations.html#albumentations.augmentations.transforms.ImageCompression) |
+fog | [RandomFog()](https://albumentations.ai/explore/transform/RandomFog/)  |
+brightness    | [RandomBrightnessContrast(contrast_limit=0)](https://albumentations.ai/explore/transform/RandomBrightnessContrast/)  |
+contrast | [RandomBrightnessContrast(brightness_limit=0)](https://albumentations.ai/explore/transform/RandomBrightnessContrast/) |
+elastic_transform | [ElasticTransform()](https://albumentations.ai/explore/transform/ElasticTransform/) |
+pixelate | [Downscale(interpolation=cv2.INTER_NEAREST)](https://albumentations.ai/explore/transform/Downscale/) |
+jpeg_compression | [ImageCompression(compression_type=0)](https://albumentations.ai/explore/transform/ImageCompression/) |
 
 
 # To run
